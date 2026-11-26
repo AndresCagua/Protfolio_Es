@@ -25,6 +25,16 @@ export const projects: Project[] = [
   {
     number: '02',
     tag: 'Proyecto propio',
+    title: 'InsureIQ — Analítica de riesgo y fraude',
+    description:
+      'Plataforma reproducible de analítica para una aseguradora automotriz ficticia: generación de datos sintéticos, ETL con validaciones y cuarentena, modelos base de fraude, frecuencia y severidad, pronósticos, exportaciones BI, API de solo lectura y dashboard Streamlit. Proyecto de apoyo a decisiones, no un sistema de suscripción automática ni de rechazo de siniestros.',
+    metrics: 'ETL reproducible · modelos base · API + BI',
+    stack: ['Python 3.12', 'pandas', 'scikit-learn', 'FastAPI', 'Streamlit', 'PostgreSQL', 'Docker'],
+    link: { label: 'Ver en GitHub', href: 'https://github.com/AndresCagua/InsureIQ' },
+  },
+  {
+    number: '03',
+    tag: 'Proyecto propio',
     title: 'FerrePlus — Sistema de inventario',
     description:
       'Plataforma full-stack para gestión de inventario en ferreterías y bodegas de repuestos: productos, clientes, proveedores, ventas, compras, movimientos de stock, gastos y reportes. Autenticación JWT con roles, dashboard con indicadores, alertas de stock bajo y reportes por fechas. Totalmente dockerizado.',
@@ -37,7 +47,7 @@ export const projects: Project[] = [
     },
   },
   {
-    number: '03',
+    number: '04',
     tag: 'Confidencial',
     title: 'ERP & POS para negocio gastronómico',
     description:
@@ -46,7 +56,7 @@ export const projects: Project[] = [
     stack: ['Java 8', 'Spring Boot', 'MySQL', 'JWT', 'Angular 15', 'Docker'],
   },
   {
-    number: '04',
+    number: '05',
     tag: 'Confidencial',
     title: 'API de logística nacional',
     description:
@@ -55,7 +65,7 @@ export const projects: Project[] = [
     stack: ['.NET 8', 'EF Core', 'Azure SQL', 'Firebase', 'Docker'],
   },
   {
-    number: '05',
+    number: '06',
     tag: 'Confidencial',
     title: 'Plataforma de gestión deportiva',
     description:
@@ -64,7 +74,7 @@ export const projects: Project[] = [
     stack: ['Laravel 12', 'PHP 8.2', 'PostgreSQL', 'MongoDB', 'Swagger', 'Docker'],
   },
   {
-    number: '06',
+    number: '07',
     tag: 'Confidencial',
     title: 'Operaciones de Data Warehouse',
     description:
@@ -73,7 +83,7 @@ export const projects: Project[] = [
     stack: ['Oracle 12c', 'PL/SQL', 'Bash', 'DataStage', 'Linux'],
   },
   {
-    number: '07',
+    number: '08',
     tag: 'Proyecto propio',
     title: 'Cardroom — Simulador de validación de tarjetas',
     description:
